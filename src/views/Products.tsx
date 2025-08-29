@@ -5,6 +5,8 @@ import {
 } from '../services/ProductService';
 import ProductDetail from '../components/ProductDetail';
 
+import type { Product } from '../types/index';
+
 /* eslint-disable react-refresh/only-export-components */
 export async function loader() {
   const products = await getProducts();
